@@ -1,6 +1,6 @@
 # Potion Child Class
 
-from item_models.item import Item
+from models.item_models.item import Item
 
 class Potion(Item):
     def __init__(self, name, restoration_type, gold_value=0):

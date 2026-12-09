@@ -29,5 +29,21 @@ class TestWeapon(unittest.TestCase):
         self.assertEqual(weapon.success_bonus, 1)
         self.assertEqual(weapon.damage_bonus, 1)
 
+    def test_weapon_defaults(self):
+        weapon = Weapon(name="Basic Sword")
+
+        self.assertEqual(weapon.success_bonus, 0)
+        self.assertEqual(weapon.damage_bonus, 0)
+        self.assertEqual(weapon.gold_value, 0)
+        self.assertFalse(weapon.is_equipped)
+
+    def test_weapon_equipped(self):
+        weapon = Weapon(
+            name="Balanced Sword",
+            is_equipped=True
+        )
+
+        self.assertTrue(weapon.is_equipped)
+
 if __name__ == '__main__':
     unittest.main()
