@@ -1,10 +1,3 @@
-Phase 1
-- Combat
-- Inventory
-- World / Story
-- Quest
-- Game State
-
 Phase 2
 - Set up folder structure.
 - Create Parent Character class
@@ -61,7 +54,8 @@ Phase 9
 - Write readme
 
 Finished
-Outlines
-- Character
-- Weapon
-- Armor
+== outlines ==
+- Combat
+- Inventory
+- World / Story
+- Quest
