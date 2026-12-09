@@ -1,0 +1,17 @@
+== World Model/Service Outline ==
+
+Model Inheritence
+
+            Area
+              |
+        ---------------------
+        |                   |
+    Floor Area             Room
+        |                   |
+   -----------         ----------------------
+   |         |         |          |         |
+Hallway     Cavern    Shop      Battle     Boss(mini/main)
+   |
+-------
+   |
+Room Type

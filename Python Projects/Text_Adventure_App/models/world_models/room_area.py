@@ -32,3 +32,10 @@ class Room(Area):
             if room.name == room_name:
                 return room
         return None
+
+    def __str__(self):
+        return (
+            f"Room: {self.name}"
+            f"{self.description}"
+            f"A {self.npcs} is facing you!"
+        )
