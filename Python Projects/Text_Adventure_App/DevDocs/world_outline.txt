@@ -18,9 +18,16 @@ Model Inheritence
 
 Floor Design
 
-                  Floor 1
-                    |
-              Main Entrance
-      -------------------------------
-      |                             |
-    Left Turn                   Right Turn
+                          Floor 1
+                            |
+                      Main Entrance
+              -------------------------------
+              |                             |
+            Left Turn                   Right Turn
+        ----------------             ------------------
+              |                             |
+            Trap/Pit                    Hall with rooms
+---------------------------          --------------------
+    |         |           |
+Fall 2F     Death      Shortcut ---
+(Miniboss)
