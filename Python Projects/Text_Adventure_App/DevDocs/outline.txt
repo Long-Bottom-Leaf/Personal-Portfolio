@@ -1,7 +1,7 @@
 Phase 2
 - Set up folder structure.
 - Create Parent Character class
-- Create Player class.
+- Create Player, shop, combat classes
 - Create StoryNode class.
 - Create GameState class.
 - Understand how story nodes connect.
