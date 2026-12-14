@@ -8,13 +8,9 @@ Model Inheritence
           |                       |
        FloorArea               RoomArea
                                   |
-                    ---------------------------
-                    |            |            |
-                  Shop        Battle       SpecialRoom
-                                |
-               -----------------------------
-               |          |             |
-      Basic Encounter   MiniBoss      Boss
+                    -------------------------------------------
+                    |            |            |               |
+                  Shop        Battle       SpecialRoom     Hallway
 
 Floor Design
 
