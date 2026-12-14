@@ -1,0 +1,26 @@
+== World Model/Service Outline ==
+
+Model Inheritence
+
+                    Area
+                      |
+          -------------------------
+          |                       |
+       FloorArea               RoomArea
+                                  |
+                    ---------------------------
+                    |            |            |
+                  Shop        Battle       SpecialRoom
+                                |
+               -----------------------------
+               |          |             |
+      Basic Encounter   MiniBoss      Boss
+
+Floor Design
+
+                  Floor 1
+                    |
+              Main Entrance
+      -------------------------------
+      |                             |
+    Left Turn                   Right Turn
