@@ -1,9 +1,6 @@
 Phase 2
-- Set up folder structure.
-- Create Parent Character class
-- Create Player, shop, combat classes
-- Create StoryNode class.
-- Create GameState class.
+
+- Test classes
 - Understand how story nodes connect.
 
 Phase 3
@@ -59,3 +56,7 @@ Finished
 - Inventory
 - World / Story
 - Quest
+
+- Set up folder structure.
+- Create Parent Character class
+- Create Floor classes and its children
